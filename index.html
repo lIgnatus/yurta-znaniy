@@ -29,8 +29,8 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/podkova-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css?v=docs-20261205">
-  <script src="assets/js/main.js?v=languages1" defer></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=inside-20261205">
+  <script src="assets/js/main.js?v=inside-20261205" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Перейти к содержанию</a>
@@ -156,11 +156,26 @@
         </div>
 
         <div class="games__grid" data-games>
-          <article class="game game--wide game--feature" data-lang="" data-deal>
-            <div class="game__media"><img src="assets/img/games/ajda-igrat.webp" alt="Коробка игры-викторины «Айда играть. Башкортостан» с игровым полем-шестиугольником" width="760" height="537" loading="lazy" decoding="async"></div>
+          <article class="game game--wide game--feature" id="ayda-igrat" data-game-view="box" data-lang="" data-deal>
+            <div class="game__gallery">
+              <div class="game__media">
+                <img data-face="box" src="assets/img/games/ajda-igrat.webp" alt="Коробка игры-викторины «Айда играть. Башкортостан» с игровым полем-шестиугольником" width="760" height="537" loading="lazy" decoding="async">
+                <img data-face="inside" src="assets/img/games/ajda-igrat-inside.webp" alt="Фишки и кубик на игровом поле с шестью цветными секторами" width="900" height="860" loading="lazy" decoding="async">
+              </div>
+              <div class="game__switch" role="group" aria-label="Вид игры" hidden>
+                <button type="button" data-show="box" aria-pressed="true">Коробка</button>
+                <button type="button" data-show="inside" aria-pressed="false">Что внутри</button>
+              </div>
+            </div>
             <div class="game__body">
               <h3 class="game__title">Игра-викторина «Айда играть. Башкортостан»</h3>
-              <p class="game__text">Викторина о&nbsp;республике в&nbsp;шести категориях: символы городов и&nbsp;районов, памятники, уникальная природа, народы и&nbsp;их обычаи, национальные праздники, литература и&nbsp;искусство.</p>
+              <div class="game__details" aria-live="polite" aria-atomic="true">
+                <p class="game__text" data-face="box">Викторина о&nbsp;республике в&nbsp;шести категориях: символы городов и&nbsp;районов, памятники, уникальная природа, народы и&nbsp;их обычаи, национальные праздники, литература и&nbsp;искусство.</p>
+                <div class="game__kit" data-face="inside">
+                  <p class="game__count"><b>144</b> карточки с вопросами</p>
+                  <p>В коробке также есть игровое поле, фишки, жетоны и кубик.</p>
+                </div>
+              </div>
               <div class="game__foot"><span class="price">2&nbsp;500&nbsp;₽</span><a class="buy" href="http://alenmart.ru/glavnaya/product/igra-viktorina-ajda-igrat-bashkortostan" target="_blank" rel="noopener">Купить<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
             </div>
           </article>

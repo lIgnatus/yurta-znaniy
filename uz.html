@@ -30,8 +30,8 @@
 <link href="apple-touch-icon.png" rel="apple-touch-icon"/>
 <link as="font" crossorigin="" href="assets/fonts/podkova-cyrillic.woff2" rel="preload" type="font/woff2"/>
 <link as="font" crossorigin="" href="assets/fonts/golos-text-cyrillic.woff2" rel="preload" type="font/woff2"/>
-<link href="assets/css/style.css?v=docs-20261205" rel="stylesheet"/>
-<script defer="" src="assets/js/main.js?v=languages1"></script>
+<link href="assets/css/style.css?v=inside-20261205" rel="stylesheet"/>
+<script defer="" src="assets/js/main.js?v=inside-20261205"></script>
 </head>
 <body>
 <a class="skip" href="#main">Asosiy qismga o‘tish</a>
@@ -149,11 +149,26 @@
 <button aria-pressed="false" class="tab" data-filter="en" type="button">Inglizcha <span>3</span></button>
 </div>
 <div class="games__grid" data-games="">
-<article class="game game--wide game--feature" data-deal="" data-lang="">
-<div class="game__media"><img alt="Viktorina qutisi va olti burchakli o‘yin maydoni" decoding="async" height="537" loading="lazy" src="assets/img/games/ajda-igrat.webp" width="760"/></div>
+<article class="game game--wide game--feature" data-deal="" data-game-view="box" data-lang="" id="ayda-igrat">
+<div class="game__gallery">
+<div class="game__media">
+<img alt="Viktorina qutisi va olti burchakli o‘yin maydoni" data-face="box" decoding="async" height="537" loading="lazy" src="assets/img/games/ajda-igrat.webp" width="760"/>
+<img alt="Olti rangli bo‘limga ajratilgan o‘yin maydonidagi donalar va kubik" data-face="inside" decoding="async" height="860" loading="lazy" src="assets/img/games/ajda-igrat-inside.webp" width="900"/>
+</div>
+<div aria-label="O‘yin ko‘rinishi" class="game__switch" hidden="" role="group">
+<button aria-pressed="true" data-show="box" type="button">Quti</button>
+<button aria-pressed="false" data-show="inside" type="button">Qutida nima bor</button>
+</div>
+</div>
 <div class="game__body">
 <h3 class="game__title">«Qani, o‘ynaymiz! Boshqirdiston» viktorinasi</h3>
-<p class="game__text">Olti mavzu: shahar va tuman ramzlari, yodgorliklar, tabiat, xalqlar va urf-odatlar, bayramlar, adabiyot va san’at.</p>
+<div aria-atomic="true" aria-live="polite" class="game__details">
+<p class="game__text" data-face="box">Olti mavzu: shahar va tuman ramzlari, yodgorliklar, tabiat, xalqlar va urf-odatlar, bayramlar, adabiyot va san’at.</p>
+<div class="game__kit" data-face="inside">
+<p class="game__count"><b>144</b> ta savol kartochkasi</p>
+<p>Qutida o‘yin maydoni, donalar, jetonlar va o‘yin kubigi ham bor.</p>
+</div>
+</div>
 <div class="game__foot"><span class="price">2 500 ₽</span><a class="buy" href="http://alenmart.ru/glavnaya/product/igra-viktorina-ajda-igrat-bashkortostan" rel="noopener" target="_blank">Sotib olish<svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a></div>
 </div>
 </article>

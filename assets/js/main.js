@@ -39,6 +39,20 @@
     });
   }
 
+  for (const card of document.querySelectorAll("[data-game-view]")) {
+    const group = card.querySelector(".game__switch");
+    const buttons = group.querySelectorAll("[data-show]");
+    for (const button of buttons) {
+      button.addEventListener("click", () => {
+        card.dataset.gameView = button.dataset.show;
+        for (const option of buttons) {
+          option.setAttribute("aria-pressed", String(option === button));
+        }
+      });
+    }
+    group.hidden = false;
+  }
+
   /* ---------- Catalogue filter by language ---------- */
   const filter = document.querySelector(".filter");
   const games = [...document.querySelectorAll("[data-games] .game")];
