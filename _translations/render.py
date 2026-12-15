@@ -47,7 +47,7 @@ def render(source, language):
 
     for block in highlights:
         value = block.get_text()
-        name = re.search(r"«[^»]+»|Knowledge Yurt|Family", value)
+        name = re.search(r"«[^»]+»|KNOWLEDGE YURT|Family", value)
         if not name:
             raise ValueError(f"{language}: missing highlighted name in {value!r}")
         mark = page.new_tag("b", attrs={"class": "name-accent"})
